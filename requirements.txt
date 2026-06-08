@@ -1,0 +1,5 @@
+# Alarm Clock CLI Application
+# Python 3.12+ required
+# Uses standard library only - no external dependencies
+
+# No external packages required
